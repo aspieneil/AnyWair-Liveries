@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fenix-a321-c-laus-the-midnight-post",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "C-LAUS \u2013 The Midnight Post",
+    "file": "fenix-a321-c-laus-the-midnight-post-v1.zip",
+    "sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0",
+    "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
+    "thumb": "fenix-a321-c-laus-the-midnight-post-v1.png",
+    "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885"
+  }
+]
