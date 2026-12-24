@@ -9,6 +9,13 @@
     "sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0",
     "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
     "thumb": "fenix-a321-c-laus-the-midnight-post-v1.png",
-    "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885"
+    "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
+    "narration_preview": {
+      "file": "showcase.zip",
+      "tag": "showcase-fenix-a321-c-laus-the-midnight-post-r1-b6883038",
+      "sha256": "a5acf83ea455c460179d8092d1aba9c2097f587af65c8b9c66d10fb19f4adb6c",
+      "size_bytes": 422004,
+      "revision": 1
+    }
   }
 ]
