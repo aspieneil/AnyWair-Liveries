@@ -16,6 +16,14 @@
       "body": "PMDG 777-300ER, 777-200LR and 777F added to the fleet library. Official catalogue downloads only; personal ZIP import and add developer removed. Expandable How to guides and the new Other Downloads section prepare for the future AnyWair VMR. The VMR is not available yet.",
       "start": "2026-12-26",
       "expires": null
+    },
+    {
+      "id": "trojan-app-1-4-7",
+      "kind": "app_update",
+      "title": "Trojan v1.4.7 — reliability patch",
+      "body": "Fixed the Windows updater so Trojan closes its own running processes before installation and reopens afterwards. Added a direct catalogue fallback when GitHub's API is rate limited. If your previous version cannot check for updates, close Trojan and install the latest setup once from https://github.com/aspieneil/AnyWair-Liveries/releases/latest. Existing liveries and settings are retained.",
+      "start": "2026-12-26",
+      "expires": null
     }
   ]
 }
