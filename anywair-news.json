@@ -8,6 +8,14 @@
       "body": "Welcome from me, Neil (Aspieneil) this will be the home of all things downloadable to make life as easy as i can for you to fly our amazing aircraft. Thanks once again. Any issues please get in touch.",
       "start": "2026-12-24",
       "expires": null
+    },
+    {
+      "id": "trojan-app-1-4-6",
+      "kind": "app_update",
+      "title": "Trojan v1.4.6",
+      "body": "PMDG 777-300ER, 777-200LR and 777F added to the fleet library. Official catalogue downloads only; personal ZIP import and add developer removed. Expandable How to guides and the new Other Downloads section prepare for the future AnyWair VMR. The VMR is not available yet.",
+      "start": "2026-12-26",
+      "expires": null
     }
   ]
 }
