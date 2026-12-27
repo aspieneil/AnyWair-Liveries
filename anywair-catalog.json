@@ -73,5 +73,25 @@
     "size_bytes": 104540732,
     "thumb": "fenix-a320-g-scot-the-wee-detour-v1.png",
     "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a"
+  },
+  {
+    "id": "fenix-a320-g-anyb-rosie",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYB \u2013 Rosie",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-ANYB",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Tropical teal and purple river artwork, flowers and capybaras, with a coordinated AnyWair cabin.",
+    "release_notes": "Initial public release v1.0. G-ANYB registration, YB nose gear doors, no SELCAL.",
+    "file": "fenix-a320-g-anyb-rosie-v1.zip",
+    "sha256": "1c6c046ffced0686c5c4a2a64161edbdcbeecabaca6b1246a6d2cf1d332bfa37",
+    "tag": "fenix-a320-g-anyb-rosie-v1-13b75515",
+    "size_bytes": 130535380,
+    "thumb": "fenix-a320-g-anyb-rosie-v1.png",
+    "thumb_tag": "fenix-a320-g-anyb-rosie-v1-13b75515"
   }
 ]
