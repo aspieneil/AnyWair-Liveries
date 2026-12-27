@@ -94,6 +94,14 @@
     "size_bytes": 123924709,
     "thumb": "fenix-a321-g-reyx-corrine-v2.png",
     "thumb_tag": "fenix-a321-g-reyx-corrine-v2-27c7c02c",
-    "release_notes": "v1.1: Sharper original metallic gold Corrine lettering on both nose sides. All other approved exterior and cabin artwork retained."
+    "release_notes": "v1.1: Sharper original metallic gold Corrine lettering on both nose sides. All other approved exterior and cabin artwork retained.",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "showcase-fenix-a321-g-reyx-corrine-r2-7c3447ed",
+      "sha256": "cf3a94a5dc5f525690ac1b043616a45e0813cf31a34359cf450046b4ec5f3739",
+      "size_bytes": 3512631,
+      "revision": 2
+    },
+    "showcase_updated_on": "2026-12-27"
   }
 ]
