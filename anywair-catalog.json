@@ -37,7 +37,15 @@
     "size_bytes": 113538521,
     "thumb": "fenix-a320-g-anya-yam-yam-v3.png",
     "thumb_tag": "fenix-a320-g-anya-yam-yam-v3-97ece6c3",
-    "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork."
+    "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork.",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "showcase-fenix-a320-g-anya-yam-yam-r3-ff99879b",
+      "sha256": "4d6e76abe55d91ad3c2ae5bceb9217bacba7a93862dff39ea5e181dfef3438f5",
+      "size_bytes": 3758634,
+      "revision": 3
+    },
+    "showcase_updated_on": "2026-12-27"
   },
   {
     "id": "fenix-a320-g-anyb-rosie",
