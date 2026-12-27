@@ -34,5 +34,24 @@
     "size_bytes": 123927461,
     "thumb": "fenix-a321-g-reyx-corrine-v1.png",
     "thumb_tag": "fenix-a321-g-reyx-corrine-v1-c3b2abd2"
+  },
+  {
+    "id": "fenix-a320-g-anya-yam-yam",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYA \u2013 Yam Yam",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-ANYA",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "release_notes": "First public release, v1.0",
+    "file": "fenix-a320-g-anya-yam-yam-v1.zip",
+    "sha256": "26b9c0bfe314fa5b651722e739d517d98d981d44f5bc0287a521477d4954c961",
+    "tag": "fenix-a320-g-anya-yam-yam-v1-8a16f524",
+    "size_bytes": 111883567,
+    "thumb": "fenix-a320-g-anya-yam-yam-v1.png",
+    "thumb_tag": "fenix-a320-g-anya-yam-yam-v1-8a16f524"
   }
 ]
