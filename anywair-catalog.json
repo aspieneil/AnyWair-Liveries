@@ -4,18 +4,19 @@
     "version": 1,
     "dev": "Fenix",
     "aircraft": "A321",
-    "name": "C-LAUS \u2013 The Midnight Post",
+    "name": "C-LAUS – The Midnight Post",
     "file": "fenix-a321-c-laus-the-midnight-post-v1.zip",
     "sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0",
     "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
     "thumb": "fenix-a321-c-laus-the-midnight-post-v1.png",
     "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
     "preview": {
-      "file": "showcase.zip",
-      "tag": "showcase-fenix-a321-c-laus-the-midnight-post-r1-c1a2e511",
-      "sha256": "7b38456bb1362d0aa90e5819f50b89ad5892cd894aaee7f9926e1460d2cd49b7",
-      "size_bytes": 3681626,
-      "revision": 1
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-c-laus-grounded-45fps.zip",
+      "sha256": "62150ab77451b4968cb2caf2c23e6ab0f146e71ea4a72e14d289bda85a16419a",
+      "size_bytes": 6230783,
+      "revision": 1,
+      "livery_sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0"
     },
     "showcase_updated_on": "2026-12-27"
   },
@@ -24,7 +25,7 @@
     "version": 3,
     "dev": "Fenix",
     "aircraft": "A320",
-    "name": "G-ANYA \u2013 Yam Yam",
+    "name": "G-ANYA – Yam Yam",
     "released_on": "2026-12-27",
     "updated_on": "2026-12-27",
     "registration": "G-ANYA",
@@ -39,11 +40,12 @@
     "thumb_tag": "fenix-a320-g-anya-yam-yam-v3-97ece6c3",
     "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork.",
     "preview": {
-      "file": "showcase.zip",
-      "tag": "showcase-fenix-a320-g-anya-yam-yam-r3-ff99879b",
-      "sha256": "4d6e76abe55d91ad3c2ae5bceb9217bacba7a93862dff39ea5e181dfef3438f5",
-      "size_bytes": 3758634,
-      "revision": 3
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-g-anya-grounded-45fps.zip",
+      "sha256": "16a50ca2b708701b5f640811b5ba6c18281d31c0f71b517aaa9ed8fab29d5d78",
+      "size_bytes": 7287220,
+      "revision": 3,
+      "livery_sha256": "a919695be8df58755b532a1f198f48e63007c6a315f33b924241e2a09727d1c9"
     },
     "showcase_updated_on": "2026-12-27"
   },
@@ -52,7 +54,7 @@
     "version": 2,
     "dev": "Fenix",
     "aircraft": "A320",
-    "name": "G-ANYB \u2013 Rosie",
+    "name": "G-ANYB – Rosie",
     "released_on": "2026-12-27",
     "updated_on": "2026-12-27",
     "registration": "G-ANYB",
@@ -67,11 +69,12 @@
     "thumb": "fenix-a320-g-anyb-rosie-v2.png",
     "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
     "preview": {
-      "file": "showcase.zip",
-      "tag": "showcase-fenix-a320-g-anyb-rosie-r2-613f8c66",
-      "sha256": "2fe609cedd1b976744ad60746ef735511d8d96aeeaec53c60e9b626fd2c5530e",
-      "size_bytes": 4084290,
-      "revision": 2
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-g-anyb-grounded-45fps.zip",
+      "sha256": "b7f31226dd05fdc7d035aad10fafd28ba1d01a8dd7f53d11cd95b30089d932e4",
+      "size_bytes": 7640440,
+      "revision": 2,
+      "livery_sha256": "6f251ddd03099bfde56f22d99a07382ebd031db685f35231995a0ef2d184aa52"
     },
     "showcase_updated_on": "2026-12-27"
   },
@@ -80,7 +83,7 @@
     "version": 2,
     "dev": "Fenix",
     "aircraft": "A320",
-    "name": "G-SCOT \u2013 The Wee Detour",
+    "name": "G-SCOT – The Wee Detour",
     "released_on": "2026-12-27",
     "updated_on": "2026-12-27",
     "registration": "G-SCOT",
@@ -95,11 +98,12 @@
     "thumb": "fenix-a320-g-scot-the-wee-detour-v2.png",
     "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956",
     "preview": {
-      "file": "showcase.zip",
-      "tag": "showcase-fenix-a320-g-scot-the-wee-detour-r2-7c942f80",
-      "sha256": "9cc9d798904915e0d81a4edd6d38226851b35b5f9b5c3957f2434bbdae8376cc",
-      "size_bytes": 3675072,
-      "revision": 2
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-g-scot-grounded-45fps.zip",
+      "sha256": "1e61317f7e9f81192b736b81cf6e64bc352b9287dbe7ab9160fd00a8168c4de8",
+      "size_bytes": 6927534,
+      "revision": 2,
+      "livery_sha256": "06c452bcfe89b09b5e353327082af44e4440a79147841dfdcd43d1626cfa6d73"
     },
     "showcase_updated_on": "2026-12-27"
   },
@@ -108,7 +112,7 @@
     "version": 2,
     "dev": "Fenix",
     "aircraft": "A321",
-    "name": "G-REYX \u2013 Corrine",
+    "name": "G-REYX – Corrine",
     "released_on": "2026-12-27",
     "updated_on": "2026-12-27",
     "registration": "G-REYX",
@@ -121,11 +125,12 @@
     "thumb_tag": "fenix-a321-g-reyx-corrine-v2-27c7c02c",
     "release_notes": "v1.1: Sharper original metallic gold Corrine lettering on both nose sides. All other approved exterior and cabin artwork retained.",
     "preview": {
-      "file": "showcase.zip",
-      "tag": "showcase-fenix-a321-g-reyx-corrine-r2-7c3447ed",
-      "sha256": "cf3a94a5dc5f525690ac1b043616a45e0813cf31a34359cf450046b4ec5f3739",
-      "size_bytes": 3512631,
-      "revision": 2
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-g-reyx-grounded-45fps.zip",
+      "sha256": "5bd999d1910d94a8647e382718e27ff4c61b0015ca7956a493a8e28336f99a40",
+      "size_bytes": 5719380,
+      "revision": 2,
+      "livery_sha256": "bad83204054327f3183f2941e56aa3dd3aa178092f795edeb14b65e3e49d9efa"
     },
     "showcase_updated_on": "2026-12-27"
   }
