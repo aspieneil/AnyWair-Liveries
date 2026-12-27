@@ -53,5 +53,25 @@
     "size_bytes": 111883567,
     "thumb": "fenix-a320-g-anya-yam-yam-v1.png",
     "thumb_tag": "fenix-a320-g-anya-yam-yam-v1-8a16f524"
+  },
+  {
+    "id": "fenix-a320-g-scot-the-wee-detour",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-SCOT \u2013 The Wee Detour",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-SCOT",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Scottish-themed AnyWair A320 with Clyde landmarks, a Highland loch mural, Lochline tartan and a coordinated cabin.",
+    "release_notes": "Initial public release, v1.0. G-SCOT registration, OT nose gear doors, no SELCAL.",
+    "file": "fenix-a320-g-scot-the-wee-detour-v1.zip",
+    "sha256": "1b3a96f3a95e085d34d192d94c2c1f14081d819ae9ca72779467f26eb3ec3cce",
+    "tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a",
+    "size_bytes": 104540732,
+    "thumb": "fenix-a320-g-scot-the-wee-detour-v1.png",
+    "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a"
   }
 ]
