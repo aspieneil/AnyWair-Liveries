@@ -19,23 +19,6 @@
     }
   },
   {
-    "id": "fenix-a321-g-reyx-corrine",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A321",
-    "name": "G-REYX \u2013 Corrine",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-REYX",
-    "variant": "A321ceo CFM Sharklets",
-    "file": "fenix-a321-g-reyx-corrine-v1.zip",
-    "sha256": "08de5bb19ce2859243649559dcc679ae402cb941311add002a1f83fa167d9310",
-    "tag": "fenix-a321-g-reyx-corrine-v1-c3b2abd2",
-    "size_bytes": 123927461,
-    "thumb": "fenix-a321-g-reyx-corrine-v1.png",
-    "thumb_tag": "fenix-a321-g-reyx-corrine-v1-c3b2abd2"
-  },
-  {
     "id": "fenix-a320-g-anya-yam-yam",
     "version": 3,
     "dev": "Fenix",
@@ -94,5 +77,23 @@
     "size_bytes": 104496865,
     "thumb": "fenix-a320-g-scot-the-wee-detour-v2.png",
     "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956"
+  },
+  {
+    "id": "fenix-a321-g-reyx-corrine",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "G-REYX \u2013 Corrine",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-REYX",
+    "variant": "A321ceo CFM Sharklets",
+    "file": "fenix-a321-g-reyx-corrine-v2.zip",
+    "sha256": "bad83204054327f3183f2941e56aa3dd3aa178092f795edeb14b65e3e49d9efa",
+    "tag": "fenix-a321-g-reyx-corrine-v2-27c7c02c",
+    "size_bytes": 123924709,
+    "thumb": "fenix-a321-g-reyx-corrine-v2.png",
+    "thumb_tag": "fenix-a321-g-reyx-corrine-v2-27c7c02c",
+    "release_notes": "v1.1: Sharper original metallic gold Corrine lettering on both nose sides. All other approved exterior and cabin artwork retained."
   }
 ]
