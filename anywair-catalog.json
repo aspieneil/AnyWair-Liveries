@@ -36,26 +36,6 @@
     "thumb_tag": "fenix-a321-g-reyx-corrine-v1-c3b2abd2"
   },
   {
-    "id": "fenix-a320-g-scot-the-wee-detour",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-SCOT \u2013 The Wee Detour",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-SCOT",
-    "variant": "A320ceo CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "description": "Scottish-themed AnyWair A320 with Clyde landmarks, a Highland loch mural, Lochline tartan and a coordinated cabin.",
-    "release_notes": "Initial public release, v1.0. G-SCOT registration, OT nose gear doors, no SELCAL.",
-    "file": "fenix-a320-g-scot-the-wee-detour-v1.zip",
-    "sha256": "1b3a96f3a95e085d34d192d94c2c1f14081d819ae9ca72779467f26eb3ec3cce",
-    "tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a",
-    "size_bytes": 104540732,
-    "thumb": "fenix-a320-g-scot-the-wee-detour-v1.png",
-    "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a"
-  },
-  {
     "id": "fenix-a320-g-anya-yam-yam",
     "version": 3,
     "dev": "Fenix",
@@ -94,5 +74,25 @@
     "size_bytes": 130531477,
     "thumb": "fenix-a320-g-anyb-rosie-v2.png",
     "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23"
+  },
+  {
+    "id": "fenix-a320-g-scot-the-wee-detour",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-SCOT \u2013 The Wee Detour",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-SCOT",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Scottish-themed AnyWair A320 with Clyde landmarks, a Highland loch mural, Lochline tartan and a coordinated cabin.",
+    "release_notes": "v1.1: Sharper original gold Rosie lettering on both nose sides. All other approved artwork, cabin and aircraft identity retained.",
+    "file": "fenix-a320-g-scot-the-wee-detour-v2.zip",
+    "sha256": "06c452bcfe89b09b5e353327082af44e4440a79147841dfdcd43d1626cfa6d73",
+    "tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956",
+    "size_bytes": 104496865,
+    "thumb": "fenix-a320-g-scot-the-wee-detour-v2.png",
+    "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956"
   }
 ]
