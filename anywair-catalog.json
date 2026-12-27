@@ -10,13 +10,14 @@
     "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
     "thumb": "fenix-a321-c-laus-the-midnight-post-v1.png",
     "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
-    "narration_preview": {
+    "preview": {
       "file": "showcase.zip",
-      "tag": "showcase-fenix-a321-c-laus-the-midnight-post-r1-b6883038",
-      "sha256": "a5acf83ea455c460179d8092d1aba9c2097f587af65c8b9c66d10fb19f4adb6c",
-      "size_bytes": 422004,
+      "tag": "showcase-fenix-a321-c-laus-the-midnight-post-r1-c1a2e511",
+      "sha256": "7b38456bb1362d0aa90e5819f50b89ad5892cd894aaee7f9926e1460d2cd49b7",
+      "size_bytes": 3681626,
       "revision": 1
-    }
+    },
+    "showcase_updated_on": "2026-12-27"
   },
   {
     "id": "fenix-a320-g-anya-yam-yam",
