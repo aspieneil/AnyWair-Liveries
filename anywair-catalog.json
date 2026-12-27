@@ -56,26 +56,6 @@
     "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v1-9696f20a"
   },
   {
-    "id": "fenix-a320-g-anyb-rosie",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-ANYB \u2013 Rosie",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-ANYB",
-    "variant": "A320ceo CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "description": "Tropical teal and purple river artwork, flowers and capybaras, with a coordinated AnyWair cabin.",
-    "release_notes": "Initial public release v1.0. G-ANYB registration, YB nose gear doors, no SELCAL.",
-    "file": "fenix-a320-g-anyb-rosie-v1.zip",
-    "sha256": "1c6c046ffced0686c5c4a2a64161edbdcbeecabaca6b1246a6d2cf1d332bfa37",
-    "tag": "fenix-a320-g-anyb-rosie-v1-13b75515",
-    "size_bytes": 130535380,
-    "thumb": "fenix-a320-g-anyb-rosie-v1.png",
-    "thumb_tag": "fenix-a320-g-anyb-rosie-v1-13b75515"
-  },
-  {
     "id": "fenix-a320-g-anya-yam-yam",
     "version": 3,
     "dev": "Fenix",
@@ -94,5 +74,25 @@
     "thumb": "fenix-a320-g-anya-yam-yam-v3.png",
     "thumb_tag": "fenix-a320-g-anya-yam-yam-v3-97ece6c3",
     "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork."
+  },
+  {
+    "id": "fenix-a320-g-anyb-rosie",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYB \u2013 Rosie",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-ANYB",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Tropical teal and purple river artwork, flowers and capybaras, with a coordinated AnyWair cabin.",
+    "release_notes": "v1.1: Sharper original gold Rosie lettering on both nose sides. All other approved artwork, cabin and aircraft identity retained.",
+    "file": "fenix-a320-g-anyb-rosie-v2.zip",
+    "sha256": "6f251ddd03099bfde56f22d99a07382ebd031db685f35231995a0ef2d184aa52",
+    "tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
+    "size_bytes": 130531477,
+    "thumb": "fenix-a320-g-anyb-rosie-v2.png",
+    "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23"
   }
 ]
