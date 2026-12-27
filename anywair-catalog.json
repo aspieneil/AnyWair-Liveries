@@ -93,7 +93,15 @@
     "tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956",
     "size_bytes": 104496865,
     "thumb": "fenix-a320-g-scot-the-wee-detour-v2.png",
-    "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956"
+    "thumb_tag": "fenix-a320-g-scot-the-wee-detour-v2-bd041956",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "showcase-fenix-a320-g-scot-the-wee-detour-r2-7c942f80",
+      "sha256": "9cc9d798904915e0d81a4edd6d38226851b35b5f9b5c3957f2434bbdae8376cc",
+      "size_bytes": 3675072,
+      "revision": 2
+    },
+    "showcase_updated_on": "2026-12-27"
   },
   {
     "id": "fenix-a321-g-reyx-corrine",
