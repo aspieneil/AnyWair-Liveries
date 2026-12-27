@@ -65,7 +65,15 @@
     "tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
     "size_bytes": 130531477,
     "thumb": "fenix-a320-g-anyb-rosie-v2.png",
-    "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23"
+    "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "showcase-fenix-a320-g-anyb-rosie-r2-613f8c66",
+      "sha256": "2fe609cedd1b976744ad60746ef735511d8d96aeeaec53c60e9b626fd2c5530e",
+      "size_bytes": 4084290,
+      "revision": 2
+    },
+    "showcase_updated_on": "2026-12-27"
   },
   {
     "id": "fenix-a320-g-scot-the-wee-detour",
