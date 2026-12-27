@@ -36,25 +36,6 @@
     "thumb_tag": "fenix-a321-g-reyx-corrine-v1-c3b2abd2"
   },
   {
-    "id": "fenix-a320-g-anya-yam-yam",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-ANYA \u2013 Yam Yam",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-ANYA",
-    "variant": "A320ceo CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "release_notes": "First public release, v1.0",
-    "file": "fenix-a320-g-anya-yam-yam-v1.zip",
-    "sha256": "26b9c0bfe314fa5b651722e739d517d98d981d44f5bc0287a521477d4954c961",
-    "tag": "fenix-a320-g-anya-yam-yam-v1-8a16f524",
-    "size_bytes": 111883567,
-    "thumb": "fenix-a320-g-anya-yam-yam-v1.png",
-    "thumb_tag": "fenix-a320-g-anya-yam-yam-v1-8a16f524"
-  },
-  {
     "id": "fenix-a320-g-scot-the-wee-detour",
     "version": 1,
     "dev": "Fenix",
@@ -93,5 +74,25 @@
     "size_bytes": 130535380,
     "thumb": "fenix-a320-g-anyb-rosie-v1.png",
     "thumb_tag": "fenix-a320-g-anyb-rosie-v1-13b75515"
+  },
+  {
+    "id": "fenix-a320-g-anya-yam-yam",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYA \u2013 Yam Yam",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-27",
+    "registration": "G-ANYA",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "release_notes": "v1.1: Corrected rear fuselage paint wrap around the fin and tailcone; original livery and cabin retained.",
+    "file": "fenix-a320-g-anya-yam-yam-v2.zip",
+    "sha256": "787ca4926d98e82eff56759f6db9f74a715820f8ab0c8b3bfb878a5aa16c6d2d",
+    "tag": "fenix-a320-g-anya-yam-yam-v2-1ef75402",
+    "size_bytes": 113550198,
+    "thumb": "fenix-a320-g-anya-yam-yam-v2.png",
+    "thumb_tag": "fenix-a320-g-anya-yam-yam-v2-1ef75402",
+    "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork."
   }
 ]
