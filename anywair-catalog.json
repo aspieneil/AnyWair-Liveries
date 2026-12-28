@@ -162,5 +162,34 @@
       "livery_sha256": "5a90e968dbd64a6a92ca0f693a655d46529a14f904a88597596d319f832416ff"
     },
     "showcase_updated_on": "2026-12-28"
+  },
+  {
+    "id": "fenix-a321-g-algo-age-of-intelligence",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "G-ALGO \u2013 Age of Intelligence",
+    "released_on": "2026-12-28",
+    "updated_on": "2026-12-28",
+    "registration": "G-ALGO",
+    "variant": "A321ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Futuristic emerald code, blue and gold circuitry and a coordinated neural-themed cabin.",
+    "release_notes": "First public release v1.0; approved artwork, narration and 45fps Halo.",
+    "file": "fenix-a321-g-algo-age-of-intelligence-v1.zip",
+    "sha256": "a4d8b7fe0936244e3b53189dab959e7271741a6347f8d1c629425fe2d4bdb8cb",
+    "tag": "fenix-a321-g-algo-age-of-intelligence-v1-f992ef1e",
+    "size_bytes": 142865572,
+    "thumb": "fenix-a321-g-algo-age-of-intelligence-v1.png",
+    "thumb_tag": "fenix-a321-g-algo-age-of-intelligence-v1-f992ef1e",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a321-g-algo-age-of-intelligence-v1-f992ef1e",
+      "sha256": "3a13e707870bd4c848390a330af0e58e01515d3a269cc09cae12c70d74026e13",
+      "size_bytes": 7051870,
+      "revision": 1,
+      "livery_sha256": "a4d8b7fe0936244e3b53189dab959e7271741a6347f8d1c629425fe2d4bdb8cb"
+    },
+    "showcase_updated_on": "2026-12-28"
   }
 ]
