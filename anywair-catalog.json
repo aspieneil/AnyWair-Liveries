@@ -1,26 +1,5 @@
 [
   {
-    "id": "fenix-a321-c-laus-the-midnight-post",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A321",
-    "name": "C-LAUS \u2013 The Midnight Post",
-    "file": "fenix-a321-c-laus-the-midnight-post-v1.zip",
-    "sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0",
-    "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
-    "thumb": "fenix-a321-c-laus-the-midnight-post-v1.png",
-    "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
-    "preview": {
-      "tag": "showcases-v1.5.1-grounded",
-      "file": "showcase-c-laus-grounded-45fps.zip",
-      "sha256": "62150ab77451b4968cb2caf2c23e6ab0f146e71ea4a72e14d289bda85a16419a",
-      "size_bytes": 6230783,
-      "revision": 1,
-      "livery_sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0"
-    },
-    "showcase_updated_on": "2026-12-27"
-  },
-  {
     "id": "fenix-a320-g-anya-yam-yam",
     "version": 3,
     "dev": "Fenix",
@@ -220,5 +199,27 @@
       "livery_sha256": "3418aa9c18650eca7d8b1aeee9762adf74ba9fac41edd3e1eb3366be2ff05bb2"
     },
     "showcase_updated_on": "2026-12-28"
+  },
+  {
+    "id": "fenix-a321-c-laus-the-midnight-post",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "C-LAUS \u2013 The Midnight Post",
+    "file": "fenix-a321-c-laus-the-midnight-post-v1.zip",
+    "sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0",
+    "tag": "fenix-a321-c-laus-the-midnight-post-v1-5bcf4885",
+    "thumb": "fenix-a321-c-laus-the-midnight-post-v2.png",
+    "thumb_tag": "fenix-a321-c-laus-the-midnight-post-v2-31db6019",
+    "showcase_updated_on": "2026-12-27",
+    "updated_on": "2026-12-28",
+    "preview": {
+      "tag": "showcases-v1.5.1-grounded",
+      "file": "showcase-c-laus-grounded-45fps.zip",
+      "sha256": "62150ab77451b4968cb2caf2c23e6ab0f146e71ea4a72e14d289bda85a16419a",
+      "size_bytes": 6230783,
+      "revision": 2,
+      "livery_sha256": "bc1187a7a09c596988baf7df6c052a3f3296ae0cde681a41059fd3681beef4f0"
+    }
   }
 ]
