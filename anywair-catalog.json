@@ -191,5 +191,34 @@
       "livery_sha256": "a4d8b7fe0936244e3b53189dab959e7271741a6347f8d1c629425fe2d4bdb8cb"
     },
     "showcase_updated_on": "2026-12-28"
+  },
+  {
+    "id": "pmdg-777f-g-load-alpha-delta",
+    "version": 1,
+    "dev": "PMDG",
+    "aircraft": "777F",
+    "name": "G-LOAD \u2013 Alpha Delta",
+    "released_on": "2026-12-28",
+    "updated_on": "2026-12-28",
+    "registration": "G-LOAD",
+    "variant": "Boeing 777 Freighter",
+    "required_version": "PMDG 777F for MSFS 2024",
+    "description": "AnyWair Cargo flagship with deep blue and gold parcel and logistics artwork.",
+    "release_notes": "First public release v1.0; approved artwork, narration and 45fps Halo.",
+    "file": "pmdg-777f-g-load-alpha-delta-v1.zip",
+    "sha256": "3418aa9c18650eca7d8b1aeee9762adf74ba9fac41edd3e1eb3366be2ff05bb2",
+    "tag": "pmdg-777f-g-load-alpha-delta-v1-eab50696",
+    "size_bytes": 58993724,
+    "thumb": "pmdg-777f-g-load-alpha-delta-v1.png",
+    "thumb_tag": "pmdg-777f-g-load-alpha-delta-v1-eab50696",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "pmdg-777f-g-load-alpha-delta-v1-eab50696",
+      "sha256": "b45462add30067280b88318850545ea22bf11028d86ee69339346cd1efa96c76",
+      "size_bytes": 5515214,
+      "revision": 1,
+      "livery_sha256": "3418aa9c18650eca7d8b1aeee9762adf74ba9fac41edd3e1eb3366be2ff05bb2"
+    },
+    "showcase_updated_on": "2026-12-28"
   }
 ]
