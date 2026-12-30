@@ -250,5 +250,34 @@
       "livery_sha256": "ac154dcd338f6c20c2d26efe5bc8feec2becaba290eb30a079621bd9bb113a4a"
     },
     "showcase_updated_on": "2026-12-29"
+  },
+  {
+    "id": "fenix-a321-g-port-portugal",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "G-PORT Portugal",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-PORT",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "A celebration of Portugal: Lisbon trams, Porto, Algarve cliffs, azulejo tiles and a coordinated cabin.",
+    "release_notes": "Initial v1.0 release. 45 FPS Halo showcase and George narration generated with ElevenLabs.",
+    "file": "fenix-a321-g-port-portugal-v1.zip",
+    "sha256": "a05f6fbfb1cdea42aa24dac07093d5c5132eec8d06559968feeee2b83f177339",
+    "tag": "fenix-a321-g-port-portugal-v1-6c3f35e3",
+    "size_bytes": 161510481,
+    "thumb": "fenix-a321-g-port-portugal-v1.png",
+    "thumb_tag": "fenix-a321-g-port-portugal-v1-6c3f35e3",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a321-g-port-portugal-v1-6c3f35e3",
+      "sha256": "411f943404b8589307cf9c1c3992753fa578eeb00197572915220b0b4c245bcd",
+      "size_bytes": 6687074,
+      "revision": 1,
+      "livery_sha256": "a05f6fbfb1cdea42aa24dac07093d5c5132eec8d06559968feeee2b83f177339"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
