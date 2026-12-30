@@ -337,5 +337,34 @@
       "livery_sha256": "6a80277fbfe77fa7f8db352715e87ced187b251b05352ee2d799f96b7e7d23d3"
     },
     "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-manc-spirit-of-manchester",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-MANC Spirit of Manchester",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-MANC",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Celebrating Manchester\u2019s industrial heritage, worker bee and Atlantic pioneers Alcock and Brown, with continuous cabin artwork.",
+    "release_notes": "Initial v1.0 release. 45 FPS Halo showcase and George narration generated with ElevenLabs.",
+    "file": "fenix-a320-g-manc-spirit-of-manchester-v1.zip",
+    "sha256": "eb21d3a746a3966684f0620feb792678fa2c62e653ea8b80a207a73db6d60501",
+    "tag": "fenix-a320-g-manc-spirit-of-manchester-v1-14660c51",
+    "size_bytes": 100509545,
+    "thumb": "fenix-a320-g-manc-spirit-of-manchester-v1.png",
+    "thumb_tag": "fenix-a320-g-manc-spirit-of-manchester-v1-14660c51",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-manc-spirit-of-manchester-v1-14660c51",
+      "sha256": "be478f6ca25eeac74b342cec262d32b3f8e526c0f4ed14c8789c3a85b66634f6",
+      "size_bytes": 7856914,
+      "revision": 1,
+      "livery_sha256": "eb21d3a746a3966684f0620feb792678fa2c62e653ea8b80a207a73db6d60501"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
