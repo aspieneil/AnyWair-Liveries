@@ -366,5 +366,34 @@
       "livery_sha256": "eb21d3a746a3966684f0620feb792678fa2c62e653ea8b80a207a73db6d60501"
     },
     "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "inibuilds-a350-900-heat-shield-g-heat",
+    "version": 1,
+    "dev": "iniBuilds",
+    "aircraft": "A350-900",
+    "name": "Heat Shield - G-HEAT",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-HEAT",
+    "variant": "A350-900ULR V2",
+    "required_version": "iniBuilds A350 Airliner V2 (MSFS 2024)",
+    "description": "Spacecraft-inspired hexagonal heat-shield tiles, dark patterned surfaces, signature gold accents and a coordinated futuristic AnyWair cabin. Designed for the A350-900ULR.",
+    "release_notes": "Initial release v1.0. Aircraft and cabin accepted in MSFS; includes narrated 45 FPS grounded Halo. Narration generated using ElevenLabs.",
+    "file": "inibuilds-a350-900-heat-shield-g-heat-v1.zip",
+    "sha256": "09ad6c2523b2d40f3dfbec0c9743ae197ae582ed29f0feb48d58b3a2ec1ba4e5",
+    "tag": "inibuilds-a350-900-heat-shield-g-heat-v1-00361576",
+    "size_bytes": 70309210,
+    "thumb": "inibuilds-a350-900-heat-shield-g-heat-v1.png",
+    "thumb_tag": "inibuilds-a350-900-heat-shield-g-heat-v1-00361576",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "inibuilds-a350-900-heat-shield-g-heat-v1-00361576",
+      "sha256": "6a242a9c3057b87591ac9e707555083756baec4b89e7ee46454b8f1476ad4e8d",
+      "size_bytes": 6429307,
+      "revision": 1,
+      "livery_sha256": "09ad6c2523b2d40f3dfbec0c9743ae197ae582ed29f0feb48d58b3a2ec1ba4e5"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
