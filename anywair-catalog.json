@@ -279,5 +279,34 @@
       "livery_sha256": "a05f6fbfb1cdea42aa24dac07093d5c5132eec8d06559968feeee2b83f177339"
     },
     "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-anyf-standard-anywair",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYF Standard AnyWair",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-ANYF",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "The AnyWair fleet's signature pearl-white, deep navy and gold paint, with its matching standard cabin.",
+    "release_notes": "Initial v1.0 release. 45 FPS Halo showcase and George narration generated with ElevenLabs.",
+    "file": "fenix-a320-g-anyf-standard-anywair-v1.zip",
+    "sha256": "a289f67899d716856f3ff325faa0caf219887d4c48a677d79293e98b5afca4dd",
+    "tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
+    "size_bytes": 83796359,
+    "thumb": "fenix-a320-g-anyf-standard-anywair-v1.png",
+    "thumb_tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
+      "sha256": "1c87c8a5ed5c53a83b0ca7aa87d4917fd1b73f056944ddfbd4b9408026374da4",
+      "size_bytes": 4554382,
+      "revision": 1,
+      "livery_sha256": "a289f67899d716856f3ff325faa0caf219887d4c48a677d79293e98b5afca4dd"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
