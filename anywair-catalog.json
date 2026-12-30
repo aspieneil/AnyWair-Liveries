@@ -1,34 +1,5 @@
 [
   {
-    "id": "fenix-a320-g-anya-yam-yam",
-    "version": 3,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-ANYA \u2013 Yam Yam",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-ANYA",
-    "variant": "A320ceo CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "release_notes": "v1.2: Sharpens the original gold Yam Yam lettering on both sides; retains the v1.1 tail wrap and all other exterior and cabin artwork.",
-    "file": "fenix-a320-g-anya-yam-yam-v3.zip",
-    "sha256": "a919695be8df58755b532a1f198f48e63007c6a315f33b924241e2a09727d1c9",
-    "tag": "fenix-a320-g-anya-yam-yam-v3-97ece6c3",
-    "size_bytes": 113538521,
-    "thumb": "fenix-a320-g-anya-yam-yam-v3.png",
-    "thumb_tag": "fenix-a320-g-anya-yam-yam-v3-97ece6c3",
-    "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork.",
-    "preview": {
-      "tag": "showcases-v1.5.1-grounded",
-      "file": "showcase-g-anya-grounded-45fps.zip",
-      "sha256": "16a50ca2b708701b5f640811b5ba6c18281d31c0f71b517aaa9ed8fab29d5d78",
-      "size_bytes": 7287220,
-      "revision": 3,
-      "livery_sha256": "a919695be8df58755b532a1f198f48e63007c6a315f33b924241e2a09727d1c9"
-    },
-    "showcase_updated_on": "2026-12-27"
-  },
-  {
     "id": "fenix-a320-g-scot-the-wee-detour",
     "version": 2,
     "dev": "Fenix",
@@ -422,6 +393,35 @@
       "size_bytes": 5745080,
       "revision": 3,
       "livery_sha256": "ff9ab6b0b0f1ecc03878f7cd21672d7b174a53191c51f84016aa3e03f1c53368"
+    },
+    "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-anya-yam-yam",
+    "version": 4,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYA \u2013 Yam Yam",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-30",
+    "registration": "G-ANYA",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "release_notes": "v1.3: Smooth continuous rounded gold-edged crown and artwork restoration. Original approved livery, cabin and identity retained. Existing narration reused; no new narration generation.",
+    "file": "fenix-a320-g-anya-yam-yam-v4.zip",
+    "sha256": "288c6f9ad8f0cbd4af90e4822a7dec22b84c527575d2ad1b3b6e63fd9611e4d7",
+    "tag": "fenix-a320-g-anya-yam-yam-v4-4adbc6bb",
+    "size_bytes": 117867121,
+    "thumb": "fenix-a320-g-anya-yam-yam-v4.png",
+    "thumb_tag": "fenix-a320-g-anya-yam-yam-v4-4adbc6bb",
+    "description": "West Midlands flagship with cobalt and gold, Birmingham bull, canals and Black Country industrial artwork.",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-anya-yam-yam-v4-4adbc6bb",
+      "sha256": "a31090cb29c9ab45d7124f3cecff368fec6bbe0b67d2adf937de5e315f543d72",
+      "size_bytes": 5356187,
+      "revision": 4,
+      "livery_sha256": "288c6f9ad8f0cbd4af90e4822a7dec22b84c527575d2ad1b3b6e63fd9611e4d7"
     },
     "showcase_updated_on": "2026-12-30"
   }
