@@ -395,5 +395,34 @@
       "livery_sha256": "09ad6c2523b2d40f3dfbec0c9743ae197ae582ed29f0feb48d58b3a2ec1ba4e5"
     },
     "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-le-croissant-volant-g-pari",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "Le Croissant Volant - G-PARI",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-PARI",
+    "variant": "A320 CFM Sharklets",
+    "required_version": "3.0.0.8462",
+    "description": "Parisian signature navy and gold, French tricolour, golden Eiffel Tower, Seine and themed cabin.",
+    "release_notes": "Initial v1.0; P06 simulator accepted; narrated 45 FPS grounded Halo. Narration generated using ElevenLabs.",
+    "file": "fenix-a320-le-croissant-volant-g-pari-v1.zip",
+    "sha256": "a718917e7f4440543e72386eba29aeff12ebc967843bffcc2d414cf8204388e7",
+    "tag": "fenix-a320-le-croissant-volant-g-pari-v1-fbd74f85",
+    "size_bytes": 114127445,
+    "thumb": "fenix-a320-le-croissant-volant-g-pari-v1.png",
+    "thumb_tag": "fenix-a320-le-croissant-volant-g-pari-v1-fbd74f85",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-le-croissant-volant-g-pari-v1-fbd74f85",
+      "sha256": "67096a8fd761ccaea5a4e383b3ac9df391deba317f55cb8f25f47f8edbff6f6a",
+      "size_bytes": 7609574,
+      "revision": 1,
+      "livery_sha256": "a718917e7f4440543e72386eba29aeff12ebc967843bffcc2d414cf8204388e7"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
