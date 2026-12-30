@@ -252,35 +252,6 @@
     "showcase_updated_on": "2026-12-30"
   },
   {
-    "id": "fenix-a320-g-anyf-standard-anywair",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-ANYF Standard AnyWair",
-    "released_on": "2026-12-30",
-    "updated_on": "2026-12-30",
-    "registration": "G-ANYF",
-    "variant": "CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "description": "The AnyWair fleet's signature pearl-white, deep navy and gold paint, with its matching standard cabin.",
-    "release_notes": "Initial v1.0 release. 45 FPS Halo showcase and George narration generated with ElevenLabs.",
-    "file": "fenix-a320-g-anyf-standard-anywair-v1.zip",
-    "sha256": "a289f67899d716856f3ff325faa0caf219887d4c48a677d79293e98b5afca4dd",
-    "tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
-    "size_bytes": 83796359,
-    "thumb": "fenix-a320-g-anyf-standard-anywair-v1.png",
-    "thumb_tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
-    "preview": {
-      "file": "showcase.zip",
-      "tag": "fenix-a320-g-anyf-standard-anywair-v1-6c86eafd",
-      "sha256": "1c87c8a5ed5c53a83b0ca7aa87d4917fd1b73f056944ddfbd4b9408026374da4",
-      "size_bytes": 4554382,
-      "revision": 1,
-      "livery_sha256": "a289f67899d716856f3ff325faa0caf219887d4c48a677d79293e98b5afca4dd"
-    },
-    "showcase_updated_on": "2026-12-30"
-  },
-  {
     "id": "fenix-a321-g-nile-jewel-of-the-nile",
     "version": 1,
     "dev": "Fenix",
@@ -422,6 +393,35 @@
       "size_bytes": 6770887,
       "revision": 2,
       "livery_sha256": "868ce2556cd5e9b1fe992fb7e6aa40eb57603c07fd8c1cd48f9540c9faa92193"
+    },
+    "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-anyf-standard-anywair",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYF Standard AnyWair",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-ANYF",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "The AnyWair fleet's signature pearl-white, deep navy and gold paint, with its matching standard cabin.",
+    "release_notes": "v1.1: Smooth continuous rounded gold-edged crown and artwork restoration. Original approved livery, cabin and identity retained. Existing narration reused; no new narration generation.",
+    "file": "fenix-a320-g-anyf-standard-anywair-v2.zip",
+    "sha256": "4f9e14f65df78a508fd8d511af118e22cf5fc1a0905289f9dcf150cceba7cc6e",
+    "tag": "fenix-a320-g-anyf-standard-anywair-v2-05bf2b35",
+    "size_bytes": 81399517,
+    "thumb": "fenix-a320-g-anyf-standard-anywair-v2.png",
+    "thumb_tag": "fenix-a320-g-anyf-standard-anywair-v2-05bf2b35",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-anyf-standard-anywair-v2-05bf2b35",
+      "sha256": "e7e5abd3a07e28c81736f392eaaa23396c3a8d49de212a4983c627a4f56348d5",
+      "size_bytes": 4462455,
+      "revision": 2,
+      "livery_sha256": "4f9e14f65df78a508fd8d511af118e22cf5fc1a0905289f9dcf150cceba7cc6e"
     },
     "showcase_updated_on": "2026-12-30"
   }
