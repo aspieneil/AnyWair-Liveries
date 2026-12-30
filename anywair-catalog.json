@@ -308,5 +308,34 @@
       "livery_sha256": "a289f67899d716856f3ff325faa0caf219887d4c48a677d79293e98b5afca4dd"
     },
     "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a321-g-nile-jewel-of-the-nile",
+    "version": 1,
+    "dev": "Fenix",
+    "aircraft": "A321",
+    "name": "G-NILE Jewel of the Nile",
+    "released_on": "2026-12-30",
+    "updated_on": "2026-12-30",
+    "registration": "G-NILE",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Egyptian-inspired lapis lazuli and gold A321, featuring the Sphinx, pyramids, Nile and a Horus falcon tail with a coordinated lotus cabin.",
+    "release_notes": "Initial v1.0 release. 45 FPS Halo showcase and George narration generated with ElevenLabs.",
+    "file": "fenix-a321-g-nile-jewel-of-the-nile-v1.zip",
+    "sha256": "6a80277fbfe77fa7f8db352715e87ced187b251b05352ee2d799f96b7e7d23d3",
+    "tag": "fenix-a321-g-nile-jewel-of-the-nile-v1-5ca55383",
+    "size_bytes": 147981080,
+    "thumb": "fenix-a321-g-nile-jewel-of-the-nile-v1.png",
+    "thumb_tag": "fenix-a321-g-nile-jewel-of-the-nile-v1-5ca55383",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a321-g-nile-jewel-of-the-nile-v1-5ca55383",
+      "sha256": "17d67f5177dff1ccc82a7088f5ec4393456d02c69f1a0d2fef9981deb50a9d08",
+      "size_bytes": 6813572,
+      "revision": 1,
+      "livery_sha256": "6a80277fbfe77fa7f8db352715e87ced187b251b05352ee2d799f96b7e7d23d3"
+    },
+    "showcase_updated_on": "2026-12-30"
   }
 ]
