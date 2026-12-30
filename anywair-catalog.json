@@ -29,35 +29,6 @@
     "showcase_updated_on": "2026-12-27"
   },
   {
-    "id": "fenix-a320-g-anyb-rosie",
-    "version": 2,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-ANYB \u2013 Rosie",
-    "released_on": "2026-12-27",
-    "updated_on": "2026-12-27",
-    "registration": "G-ANYB",
-    "variant": "A320ceo CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "description": "Tropical teal and purple river artwork, flowers and capybaras, with a coordinated AnyWair cabin.",
-    "release_notes": "v1.1: Sharper original gold Rosie lettering on both nose sides. All other approved artwork, cabin and aircraft identity retained.",
-    "file": "fenix-a320-g-anyb-rosie-v2.zip",
-    "sha256": "6f251ddd03099bfde56f22d99a07382ebd031db685f35231995a0ef2d184aa52",
-    "tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
-    "size_bytes": 130531477,
-    "thumb": "fenix-a320-g-anyb-rosie-v2.png",
-    "thumb_tag": "fenix-a320-g-anyb-rosie-v2-351d9d23",
-    "preview": {
-      "tag": "showcases-v1.5.1-grounded",
-      "file": "showcase-g-anyb-grounded-45fps.zip",
-      "sha256": "b7f31226dd05fdc7d035aad10fafd28ba1d01a8dd7f53d11cd95b30089d932e4",
-      "size_bytes": 7640440,
-      "revision": 2,
-      "livery_sha256": "6f251ddd03099bfde56f22d99a07382ebd031db685f35231995a0ef2d184aa52"
-    },
-    "showcase_updated_on": "2026-12-27"
-  },
-  {
     "id": "fenix-a320-g-scot-the-wee-detour",
     "version": 2,
     "dev": "Fenix",
@@ -422,6 +393,35 @@
       "size_bytes": 5594328,
       "revision": 2,
       "livery_sha256": "adb65f157af1d0beb8ac5b3391dfdcb93615de0bf34f48b03d02e7f62e6c6eff"
+    },
+    "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-anyb-rosie",
+    "version": 3,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-ANYB \u2013 Rosie",
+    "released_on": "2026-12-27",
+    "updated_on": "2026-12-30",
+    "registration": "G-ANYB",
+    "variant": "A320ceo CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Tropical teal and purple river artwork, flowers and capybaras, with a coordinated AnyWair cabin.",
+    "release_notes": "v1.2: Smooth continuous rounded gold-edged crown and artwork restoration. Original approved livery, cabin and identity retained. Existing narration reused; no new narration generation.",
+    "file": "fenix-a320-g-anyb-rosie-v3.zip",
+    "sha256": "ff9ab6b0b0f1ecc03878f7cd21672d7b174a53191c51f84016aa3e03f1c53368",
+    "tag": "fenix-a320-g-anyb-rosie-v3-28acba8c",
+    "size_bytes": 135692565,
+    "thumb": "fenix-a320-g-anyb-rosie-v3.png",
+    "thumb_tag": "fenix-a320-g-anyb-rosie-v3-28acba8c",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-anyb-rosie-v3-28acba8c",
+      "sha256": "45cbb70fd575fdc2f99ef27308c57249cfdfde0c7503e91c4bdceffbbf9aed85",
+      "size_bytes": 5745080,
+      "revision": 3,
+      "livery_sha256": "ff9ab6b0b0f1ecc03878f7cd21672d7b174a53191c51f84016aa3e03f1c53368"
     },
     "showcase_updated_on": "2026-12-30"
   }
