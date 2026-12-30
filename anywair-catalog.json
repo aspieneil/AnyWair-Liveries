@@ -194,35 +194,6 @@
     }
   },
   {
-    "id": "fenix-a320-g-cost-alicante",
-    "version": 1,
-    "dev": "Fenix",
-    "aircraft": "A320",
-    "name": "G-COST Alicante",
-    "released_on": "2026-12-29",
-    "updated_on": "2026-12-29",
-    "registration": "G-COST",
-    "variant": "CFM Sharklets",
-    "required_version": "Fenix v3.0.0.8462",
-    "description": "Alicante celebrates the Costa Blanca with its iconic mosaic tiles, palms, castle and Mediterranean colours.",
-    "release_notes": "Initial release. Approved simulator-checked repaint with 45 FPS Halo showcase and George narration (ElevenLabs).",
-    "file": "fenix-a320-g-cost-alicante-v1.zip",
-    "sha256": "ac154dcd338f6c20c2d26efe5bc8feec2becaba290eb30a079621bd9bb113a4a",
-    "tag": "fenix-a320-g-cost-alicante-v1-3dc76b8c",
-    "size_bytes": 135823479,
-    "thumb": "fenix-a320-g-cost-alicante-v1.png",
-    "thumb_tag": "fenix-a320-g-cost-alicante-v1-3dc76b8c",
-    "preview": {
-      "file": "showcase.zip",
-      "tag": "fenix-a320-g-cost-alicante-v1-3dc76b8c",
-      "sha256": "081fa4968e78cf475069bee8d0a93a5c2637b250e79fd65f32afb3588b3b5b5d",
-      "size_bytes": 7580148,
-      "revision": 1,
-      "livery_sha256": "ac154dcd338f6c20c2d26efe5bc8feec2becaba290eb30a079621bd9bb113a4a"
-    },
-    "showcase_updated_on": "2026-12-29"
-  },
-  {
     "id": "fenix-a321-g-port-portugal",
     "version": 1,
     "dev": "Fenix",
@@ -422,6 +393,35 @@
       "size_bytes": 4462455,
       "revision": 2,
       "livery_sha256": "4f9e14f65df78a508fd8d511af118e22cf5fc1a0905289f9dcf150cceba7cc6e"
+    },
+    "showcase_updated_on": "2026-12-30"
+  },
+  {
+    "id": "fenix-a320-g-cost-alicante",
+    "version": 2,
+    "dev": "Fenix",
+    "aircraft": "A320",
+    "name": "G-COST Alicante",
+    "released_on": "2026-12-29",
+    "updated_on": "2026-12-30",
+    "registration": "G-COST",
+    "variant": "CFM Sharklets",
+    "required_version": "Fenix v3.0.0.8462",
+    "description": "Alicante celebrates the Costa Blanca with its iconic mosaic tiles, palms, castle and Mediterranean colours.",
+    "release_notes": "v1.1: Smooth continuous rounded gold-edged crown and artwork restoration. Original approved livery, cabin and identity retained. Existing narration reused; no new narration generation.",
+    "file": "fenix-a320-g-cost-alicante-v2.zip",
+    "sha256": "adb65f157af1d0beb8ac5b3391dfdcb93615de0bf34f48b03d02e7f62e6c6eff",
+    "tag": "fenix-a320-g-cost-alicante-v2-3140ffbc",
+    "size_bytes": 133587922,
+    "thumb": "fenix-a320-g-cost-alicante-v2.png",
+    "thumb_tag": "fenix-a320-g-cost-alicante-v2-3140ffbc",
+    "preview": {
+      "file": "showcase.zip",
+      "tag": "fenix-a320-g-cost-alicante-v2-3140ffbc",
+      "sha256": "44e57b54c02db7f553880e760837740812ce12c31dd0bc3413416ce2ebebecdc",
+      "size_bytes": 5594328,
+      "revision": 2,
+      "livery_sha256": "adb65f157af1d0beb8ac5b3391dfdcb93615de0bf34f48b03d02e7f62e6c6eff"
     },
     "showcase_updated_on": "2026-12-30"
   }
