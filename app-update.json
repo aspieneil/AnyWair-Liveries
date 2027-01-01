@@ -1,7 +1,7 @@
 {
-  "version": "1.5.4",
-  "tag": "app-v1.5.4",
+  "version": "1.5.5",
+  "tag": "app-v1.5.5",
   "asset": "AnyWair-Livery-Installer-Setup.exe",
-  "sha256": "da2e5adf341791a99650aeebd75aa17e7dcb7bf826808558f74961e3c00d912e",
-  "size_bytes": 22547213
+  "sha256": "d92e3cd8fdc7fc850fb6366cb0e0c58d1794e0ccd65e421245702b31bb60d7f2",
+  "size_bytes": 22557100
 }
